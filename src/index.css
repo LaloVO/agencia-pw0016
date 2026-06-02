@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* INMOHOUSE — Navy canvas theme */
+    --background: 234 48% 11%;       /* #0D0F2B */
+    --foreground: 0 0% 96%;
+
+    --card: 234 42% 15%;
+    --card-foreground: 0 0% 96%;
+
+    --popover: 234 42% 15%;
+    --popover-foreground: 0 0% 96%;
+
+    --primary: 49 100% 46%;          /* #ECC400 gold */
+    --primary-foreground: 234 48% 11%;
+
+    --secondary: 234 35% 20%;
+    --secondary-foreground: 0 0% 96%;
+
+    --muted: 234 30% 22%;
+    --muted-foreground: 230 25% 65%;
+
+    --accent: 49 100% 46%;
+    --accent-foreground: 234 48% 11%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 234 25% 22%;
+    --input: 234 25% 22%;
+    --ring: 49 100% 46%;
+
+    --radius: 0.75rem;
+
+    --shadow-elegant: 0 10px 40px -10px rgba(0,0,0,0.5);
+    --shadow-card: 0 4px 20px -4px rgba(0,0,0,0.4);
+
+    --sidebar-background: 234 48% 11%;
+    --sidebar-foreground: 0 0% 96%;
+    --sidebar-primary: 49 100% 46%;
+    --sidebar-primary-foreground: 234 48% 11%;
+    --sidebar-accent: 234 35% 20%;
+    --sidebar-accent-foreground: 0 0% 96%;
+    --sidebar-border: 234 25% 22%;
+    --sidebar-ring: 49 100% 46%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ih-navy text-white font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+
+  ::selection {
+    background: #ECC400;
+    color: #0D0F2B;
+  }
+}
+
+@layer components {
+  .ih-container {
+    @apply max-w-[88rem] mx-auto px-5 md:px-10;
+  }
+}
+
+@layer utilities {
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Reveal on scroll */
+  .reveal-up {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s cubic-bezier(0.2, 1, 0.3, 1), transform 0.8s cubic-bezier(0.2, 1, 0.3, 1);
+  }
+  .reveal-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+  .reveal-delay-4 { transition-delay: 0.4s; }
+
+  /* Gold glow */
+  .gold-glow {
+    box-shadow: 0 0 30px rgba(236, 196, 0, 0.18), 0 0 60px rgba(236, 196, 0, 0.08);
+  }
+
+  /* Glass surface */
+  .glass {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .glass-gold {
+    background: rgba(236, 196, 0, 0.06);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(236, 196, 0, 0.2);
+  }
+}
