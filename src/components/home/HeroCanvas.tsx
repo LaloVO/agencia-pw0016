@@ -1,24 +1,21 @@
-import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, MessageCircle } from 'lucide-react';
 import { useSiteUser } from '@/hooks/useSiteUser';
 
-/* Large background watermark — pure stroke, very faint, no jaggies */
 const HouseWatermark = () => (
   <svg
     viewBox="0 0 400 340"
     fill="none"
     className="absolute pointer-events-none select-none"
     style={{
-      width: 'clamp(520px, 70vw, 960px)',
+      width: 'clamp(520px, 68vw, 940px)',
       top: '50%',
-      right: '-8%',
+      right: '-6%',
       transform: 'translateY(-52%)',
       opacity: 0.055,
     }}
     aria-hidden="true"
   >
-    {/* Outer roof */}
     <polyline
       points="10,210 200,20 390,210"
       stroke="#ECC400"
@@ -26,9 +23,7 @@ const HouseWatermark = () => (
       strokeLinecap="round"
       strokeLinejoin="round"
     />
-    {/* Main walls */}
     <rect x="52" y="210" width="296" height="120" stroke="#ECC400" strokeWidth="12" strokeLinejoin="round" />
-    {/* Door / inner square */}
     <rect x="130" y="232" width="140" height="98" stroke="#ECC400" strokeWidth="9" strokeLinejoin="round" />
   </svg>
 );
@@ -38,24 +33,12 @@ export default function HeroCanvas() {
   const waPhone = user?.telefono_usuario?.replace(/\D/g, '') ?? '528441014079';
   const waUrl = `https://wa.me/${waPhone}?text=${encodeURIComponent('Hola, me interesa conocer sus propiedades')}`;
 
-  const heroRef = useRef<HTMLElement>(null);
-  useEffect(() => {
-    const els = heroRef.current?.querySelectorAll<HTMLElement>('[data-reveal]');
-    els?.forEach((el, i) => {
-      setTimeout(() => {
-        el.style.opacity = '1';
-        el.style.transform = 'translateY(0)';
-      }, 180 + i * 130);
-    });
-  }, []);
-
   return (
     <section
-      ref={heroRef}
       className="relative min-h-screen flex flex-col justify-center overflow-hidden"
       style={{ background: '#0D0F2B' }}
     >
-      {/* Soft radial ambient */}
+      {/* Ambient glow */}
       <div
         className="pointer-events-none absolute inset-0"
         style={{
@@ -64,17 +47,12 @@ export default function HeroCanvas() {
         }}
       />
 
-      {/* House watermark — right side, behind text */}
       <HouseWatermark />
 
-      {/* Content */}
       <div className="ih-container relative z-10 py-32 md:py-0 md:min-h-screen md:flex md:flex-col md:justify-center">
 
         {/* Eyebrow */}
-        <div
-          data-reveal
-          style={{ opacity: 0, transform: 'translateY(22px)', transition: 'opacity 0.75s ease, transform 0.75s ease' }}
-        >
+        <div className="hero-anim" style={{ animationDelay: '0.1s' }}>
           <div className="flex items-center gap-3 mb-8">
             <svg width="22" height="22" viewBox="0 0 40 40" fill="none" className="shrink-0">
               <polyline points="4,22 20,6 36,22" stroke="#ECC400" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
@@ -88,18 +66,12 @@ export default function HeroCanvas() {
         </div>
 
         {/* Main headline */}
-        <div
-          data-reveal
-          style={{ opacity: 0, transform: 'translateY(22px)', transition: 'opacity 0.75s ease, transform 0.75s ease' }}
-        >
+        <div className="hero-anim" style={{ animationDelay: '0.22s' }}>
           <h1 className="font-display font-black uppercase leading-[0.88] tracking-tight">
             <span className="block text-white" style={{ fontSize: 'clamp(3.6rem, 9vw, 8rem)' }}>
               TU MEJOR
             </span>
-            <span
-              className="block text-ih-gold"
-              style={{ fontSize: 'clamp(3.6rem, 9vw, 8rem)' }}
-            >
+            <span className="block text-ih-gold" style={{ fontSize: 'clamp(3.6rem, 9vw, 8rem)' }}>
               OPCIÓN DE
             </span>
             <span className="block text-white" style={{ fontSize: 'clamp(3.6rem, 9vw, 8rem)' }}>
@@ -110,9 +82,8 @@ export default function HeroCanvas() {
 
         {/* Divider + tagline */}
         <div
-          data-reveal
-          className="mt-8 flex flex-col sm:flex-row sm:items-center gap-5"
-          style={{ opacity: 0, transform: 'translateY(22px)', transition: 'opacity 0.75s ease, transform 0.75s ease' }}
+          className="hero-anim mt-8 flex flex-col sm:flex-row sm:items-center gap-5"
+          style={{ animationDelay: '0.34s' }}
         >
           <div className="w-12 h-0.5 bg-ih-gold rounded-full shrink-0" />
           <p className="font-sans text-ih-muted text-base leading-relaxed max-w-sm">
@@ -123,9 +94,8 @@ export default function HeroCanvas() {
 
         {/* CTAs */}
         <div
-          data-reveal
-          className="mt-10 flex flex-col sm:flex-row gap-3"
-          style={{ opacity: 0, transform: 'translateY(22px)', transition: 'opacity 0.75s ease, transform 0.75s ease' }}
+          className="hero-anim mt-10 flex flex-col sm:flex-row gap-3"
+          style={{ animationDelay: '0.46s' }}
         >
           <Link
             to="/propiedades"
@@ -145,11 +115,10 @@ export default function HeroCanvas() {
           </a>
         </div>
 
-        {/* Minimal stats row */}
+        {/* Stats */}
         <div
-          data-reveal
-          className="mt-14 flex items-center gap-8 flex-wrap"
-          style={{ opacity: 0, transform: 'translateY(22px)', transition: 'opacity 0.75s ease, transform 0.75s ease' }}
+          className="hero-anim mt-14 flex items-center gap-8 flex-wrap"
+          style={{ animationDelay: '0.58s' }}
         >
           {[
             { value: '500+', label: 'Propiedades' },
@@ -164,7 +133,6 @@ export default function HeroCanvas() {
         </div>
       </div>
 
-      {/* Fade into next section */}
       <div
         className="pointer-events-none absolute bottom-0 left-0 right-0 h-28"
         style={{ background: 'linear-gradient(to bottom, transparent, #0D0F2B)' }}

@@ -95,7 +95,7 @@ export default function Navbar() {
       {/* Mobile drawer */}
       <div
         className={cn(
-          'fixed inset-0 z-50 md:hidden transition-all duration-300',
+          'fixed inset-0 z-50 md:hidden overflow-hidden',
           open ? 'pointer-events-auto' : 'pointer-events-none'
         )}
       >
