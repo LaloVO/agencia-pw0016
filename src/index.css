@@ -2,6 +2,12 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Hero animation — top level, never inside @layer */
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
 @layer base {
   :root {
     /* INMOHOUSE — Navy canvas theme */
@@ -103,11 +109,7 @@
   .reveal-delay-3 { transition-delay: 0.3s; }
   .reveal-delay-4 { transition-delay: 0.4s; }
 
-  /* Hero fade-slide animations — CSS only, no JS needed */
-  @keyframes fadeSlideUp {
-    from { opacity: 0; transform: translateY(24px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
+  /* Hero fade animation class */
   .hero-anim {
     opacity: 0;
     animation: fadeSlideUp 0.75s cubic-bezier(0.2, 1, 0.3, 1) both;
