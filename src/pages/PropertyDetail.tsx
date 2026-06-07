@@ -17,7 +17,7 @@ export default function PropertyDetail() {
     enabled: !!id,
   });
 
-  const waPhone = user?.telefono_usuario?.replace(/\D/g, '') ?? '528441014079';
+  const waPhone = user?.telefono_usuario?.replace(/\D/g, '') ?? '5210000000000';
   const waMsg = property
     ? encodeURIComponent(`Hola, me interesa la propiedad: ${property.nombre}`)
     : '';
@@ -64,7 +64,7 @@ export default function PropertyDetail() {
   return (
     <>
       <Helmet>
-        <title>{property.nombre} | Inmohouse</title>
+        <title>{property.nombre} | Agencia</title>
         <meta name="description" content={property.descripcion ?? property.nombre} />
       </Helmet>
 

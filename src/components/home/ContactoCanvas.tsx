@@ -4,7 +4,7 @@ import { useSiteUser } from '@/hooks/useSiteUser';
 
 export default function ContactoCanvas() {
   const { user } = useSiteUser();
-  const phone = user?.telefono_usuario?.replace(/\D/g, '') ?? '528441014079';
+  const phone = user?.telefono_usuario?.replace(/\D/g, '') ?? '5210000000000';
   const waUrl = `https://wa.me/${phone}?text=${encodeURIComponent('Hola, me interesa información sobre sus propiedades')}`;
   const sectionRef = useRef<HTMLElement>(null);
 
@@ -60,7 +60,7 @@ export default function ContactoCanvas() {
               </div>
               <div>
                 <p className="font-display font-bold text-white text-base">WhatsApp</p>
-                <p className="font-sans text-ih-muted text-sm">Respuesta rápida · 844 101 4079</p>
+                <p className="font-sans text-ih-muted text-sm">Respuesta rápida · 521 000 000 0000</p>
               </div>
             </a>
 
@@ -73,12 +73,12 @@ export default function ContactoCanvas() {
               </div>
               <div>
                 <p className="font-display font-bold text-white text-base">Teléfono</p>
-                <p className="font-sans text-ih-muted text-sm">477 890 0262 · León, Guanajuato</p>
+                <p className="font-sans text-ih-muted text-sm">521 000 000 0000 · León, Guanajuato</p>
               </div>
             </a>
 
             <a
-              href="https://www.facebook.com/profile.php?id=100063616806856"
+              href="#"
               target="_blank"
               rel="noopener noreferrer"
               className="reveal-up flex items-center gap-4 p-5 rounded-3xl glass border border-white/6 hover:border-ih-gold/40 hover:shadow-gold transition-all duration-300 group"
@@ -88,7 +88,7 @@ export default function ContactoCanvas() {
               </div>
               <div>
                 <p className="font-display font-bold text-white text-base">Facebook</p>
-                <p className="font-sans text-ih-muted text-sm">@inmohouseasesoriainmobiliaria</p>
+                <p className="font-sans text-ih-muted text-sm">@agencia</p>
               </div>
             </a>
           </div>

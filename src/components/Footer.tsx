@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Phone, Facebook } from 'lucide-react';
 
-const InmohouseIcon = () => (
+const AgenciaIcon = () => (
   <svg width="28" height="28" viewBox="0 0 40 40" fill="none">
     <polyline points="4,22 20,6 36,22" stroke="#ECC400" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
     <rect x="9" y="22" width="22" height="14" stroke="#ECC400" strokeWidth="3.5" strokeLinejoin="round" fill="none" />
@@ -17,8 +17,8 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <div className="flex items-center gap-2.5 mb-4">
-              <InmohouseIcon />
-              <span className="font-display font-black text-lg tracking-widest text-white uppercase">INMOHOUSE</span>
+              <AgenciaIcon />
+              <span className="font-display font-black text-lg tracking-widest text-white uppercase">AGENCIA</span>
             </div>
             <p className="font-sans text-sm text-ih-muted leading-relaxed max-w-xs">
               Tu mejor opción de inversión inmobiliaria en León, Guanajuato y Coahuila.
@@ -56,7 +56,7 @@ export default function Footer() {
                 className="flex items-center gap-2 font-sans text-sm text-ih-muted hover:text-white transition-colors"
               >
                 <Phone className="w-4 h-4 text-ih-gold" />
-                844 101 4079
+                521 000 000 0000
               </a>
               <a
                 href="https://wa.me/524778900262"
@@ -65,16 +65,16 @@ export default function Footer() {
                 className="flex items-center gap-2 font-sans text-sm text-ih-muted hover:text-white transition-colors"
               >
                 <Phone className="w-4 h-4 text-ih-gold" />
-                477 890 0262
+                521 000 000 0000
               </a>
               <a
-                href="https://www.facebook.com/profile.php?id=100063616806856"
+                href="#"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 font-sans text-sm text-ih-muted hover:text-white transition-colors"
               >
                 <Facebook className="w-4 h-4 text-ih-gold" />
-                @inmohouseasesoriainmobiliaria
+                @agencia
               </a>
             </div>
           </div>
@@ -82,7 +82,7 @@ export default function Footer() {
 
         <div className="border-t border-white/5 pt-6 flex flex-col sm:flex-row items-center justify-between gap-2">
           <p className="font-sans text-xs text-ih-muted">
-            © {new Date().getFullYear()} Inmohouse Asesoría Inmobiliaria
+            © {new Date().getFullYear()} Agencia
           </p>
           <p className="font-sans text-xs text-ih-muted/50">
             Powered by Homepty

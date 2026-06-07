@@ -10,7 +10,7 @@ const links = [
   { to: '/solicita-inmueble', label: 'Solicitar', icon: FileSearch },
 ];
 
-const InmohouseLogo = () => (
+const AgenciaLogo = () => (
   <Link to="/" className="flex items-center gap-2.5 group">
     <svg width="32" height="32" viewBox="0 0 40 40" fill="none" className="shrink-0">
       <polyline
@@ -25,7 +25,7 @@ const InmohouseLogo = () => (
       <rect x="14" y="26" width="12" height="10" stroke="#ECC400" strokeWidth="2.5" strokeLinejoin="round" fill="none" />
     </svg>
     <span className="font-display font-black text-xl tracking-widest text-white uppercase leading-none">
-      INMOHOUSE
+      AGENCIA
     </span>
   </Link>
 );
@@ -54,7 +54,7 @@ export default function Navbar() {
         )}
       >
         <div className="ih-container flex items-center justify-between">
-          <InmohouseLogo />
+          <AgenciaLogo />
 
           <nav className="hidden md:flex items-center gap-1">
             {links.map(({ to, label }) => (
@@ -115,7 +115,7 @@ export default function Navbar() {
           style={{ background: 'rgba(13,15,43,0.97)', backdropFilter: 'blur(20px)' }}
         >
           <div className="flex items-center justify-between mb-10">
-            <InmohouseLogo />
+            <AgenciaLogo />
             <button
               onClick={() => setOpen(false)}
               className="p-2 rounded-full hover:bg-white/5 transition-colors"
@@ -152,7 +152,7 @@ export default function Navbar() {
             WhatsApp
           </a>
           <p className="mt-4 text-center font-sans text-xs text-ih-muted">
-            844 101 4079 · 477 890 0262
+            521 000 000 0000 · 521 000 000 0000
           </p>
         </div>
       </div>

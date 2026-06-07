@@ -10,7 +10,7 @@ export default function SolicitaInmueble() {
   return (
     <>
       <Helmet>
-        <title>Solicitar Inmueble | Inmohouse</title>
+        <title>Solicitar Inmueble | Agencia</title>
         <meta name="description" content="Cuéntanos qué propiedad buscas. Te asesoramos sin compromiso." />
       </Helmet>
 

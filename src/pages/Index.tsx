@@ -10,7 +10,7 @@ export default function Index() {
   return (
     <>
       <Helmet>
-        <title>Inmohouse — Tu Mejor Opción de Inversión</title>
+        <title>Agencia — Tu Mejor Opción de Inversión</title>
         <meta name="description" content="Propiedades en venta y renta en León y Coahuila. INFONAVIT, MEJORAVIT, crédito hipotecario." />
       </Helmet>
 

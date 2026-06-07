@@ -30,7 +30,7 @@ const HouseWatermark = () => (
 
 export default function HeroCanvas() {
   const { user } = useSiteUser();
-  const waPhone = user?.telefono_usuario?.replace(/\D/g, '') ?? '528441014079';
+  const waPhone = user?.telefono_usuario?.replace(/\D/g, '') ?? '5210000000000';
   const waUrl = `https://wa.me/${waPhone}?text=${encodeURIComponent('Hola, me interesa conocer sus propiedades')}`;
 
   return (

@@ -28,7 +28,7 @@ export default function PropertiesPage() {
   return (
     <>
       <Helmet>
-        <title>Propiedades | Inmohouse</title>
+        <title>Propiedades | Agencia</title>
         <meta name="description" content="Catálogo completo de propiedades en venta y renta. León, Guanajuato y Coahuila." />
       </Helmet>
 
